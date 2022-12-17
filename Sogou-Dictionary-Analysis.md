@@ -177,7 +177,7 @@
 
 **[拼音所表示的词条数] [拼音索引的长度] [拼音的索引] [词的长度] [词] [词的权重的长度] [词的权重] [词的长度] [词] [词的权重序号的长度] [词的权重序号]**
 
-![2ED0-2FF00](images/2ED0-2FF00.png)
+![2ED0-2FF00](https://github.com/Cassius0924/Scel2Rime/blob/main/images/2ED0-2FF00.png)
 
 
 
