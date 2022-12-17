@@ -4,7 +4,7 @@
 
 **先放个图压压惊 :)**
 
-![BinED](images/BinED.png)
+![BinED](https://github.com/Cassius0924/Scel2Rime/blob/main/images/BinED.png)
 
 
 
@@ -36,7 +36,7 @@
 :%!xxd -r
 ```
 
-![Vim xxd](images/VimInHex.png)
+![Vim xxd](https://github.com/Cassius0924/Scel2Rime/blob/main/images/VimInHex.png)
 
 左边的8位数为范围，中间的16列为**文件数据**，右边为~~乱码~~。不必在意右边的乱码，这并不影响我们解析词库。
 
@@ -65,7 +65,7 @@
 
 每$2$字节（$2$列）表示$1$个数据。数据为数字或文字，其中文字又包括字母和汉字。如图为**`0x0120`**至**`0x013F`**的数据：
 
-![0120-0123](images/0120-0130Example.png)
+![0120-0123Example](https://github.com/Cassius0924/Scel2Rime/blob/main/images/0120-0130Example.png)
 
 <u>由于文字使用的是**UTF-16LE编码**，因此数据需要***从右往左***读，例如**``0x0120``**和**``0x0121``**表示十六进制**``0xBEE0``**，即十进制$48864$</u>。
 
@@ -86,7 +86,7 @@
 
 ---
 
-![0120-0130More](images/0120-0130.png)
+![0120-0130](https://github.com/Cassius0924/Scel2Rime/blob/main/images/0120-0130.png)
 
 - 绿色框`#00FF00`的数据表示数字$48864+0=48864$，即**不同音的词条数**有48864个；
 
@@ -114,7 +114,7 @@
 
 ---
 
-![1540-1550](images/1540-1550.png)
+![1540-1550](https://github.com/Cassius0924/Scel2Rime/blob/main/images/1540-1550.png)
 
 - 前两个绿色框`#00FF00`的数据表示数字$413+0=413$，即**拼音表的拼音数**为413个；
 
