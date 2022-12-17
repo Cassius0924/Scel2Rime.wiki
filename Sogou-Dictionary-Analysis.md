@@ -1,7 +1,7 @@
 # 搜狗拼音词库文件解析
 
 **先放点图压压惊 :)**
-![EnglishPicture](images/EnglishPicture.png)
+![EnglishPicture](https://github.com/Cassius0924/Scel2Rime/blob/main/images/EnglishPicture.png)
 ![transparentPicture](https://github.com/Cassius0924/Scel2Rime/blob/main/images/transparentPicture.png)
 ![BinED](https://github.com/Cassius0924/Scel2Rime/blob/main/images/BinED.png)
 
