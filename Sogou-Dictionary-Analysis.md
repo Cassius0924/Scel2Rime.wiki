@@ -1,15 +1,10 @@
 # 搜狗拼音词库文件解析
 
-
-
-**先放个图压压惊 :)**
-
+**先放点图压压惊 :)**
+![BinED](https://github.com/Cassius0924/Scel2Rime/blob/main/images/transparentPicture.png)
 ![BinED](https://github.com/Cassius0924/Scel2Rime/blob/main/images/BinED.png)
 
-
-
 下载词库：[搜狗输入法词库](https://pinyin.sogou.com/dict/)与[QQ输入法词库](http://cdict.qq.pinyin.cn/)
-
 
 
 ## 词库格式
